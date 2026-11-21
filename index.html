@@ -3,43 +3,208 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AmbulanceInfo | Home</title>
+    <meta name="description" content="Learn about emergency ambulance services and the ambulance dispatch process.">
+    <title>Dispatcher | Home</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
+    <header class="header">
+        <div class="container navbar">
 
-<header>
-<h1>AmbulanceInfo</h1>
+            <a href="index.html" class="logo">
+                Ambulance<span>Info</span>
+            </a>
 
-<nav>
-<a href="index.html">Home</a>
-<a href="about.html">About</a>
-<a href="services.html">Services</a>
-<a href="dispatch.html">How It Works</a>
-<a href="faq.html">FAQs</a>
-<a href="resources.html">Resources</a>
-</nav>
-</header>
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+                &#9776;
+            </button>
 
-<main>
-<section>
-<h2>Understanding Emergency Ambulance Services</h2>
-<p>
-Learn about ambulance services, emergency response
-and the ambulance dispatch process.
-</p>
+            <nav id="navigation">
+                <a href="index.html" class="active">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="dispatch.html">How It Works</a>
+                <a href="faq.html">FAQs</a>
+                <a href="resources.html">Resources</a>
+            </nav>
 
-<a href="dispatch.html">Explore the Dispatch Process</a>
-</section>
-</main>
+        </div>
+    </header>
 
-<footer>
-<p>2026 AmbulanceInfo | Academic Informational Project</p>
-<p>This website does not provide emergency dispatch services.</p>
-</footer>
+    <main>
 
-<script src="js/script.js"></script>
+        <!-- Hero section -->
+        <section class="hero">
+            <div class="container hero-content">
+
+                <span class="eyebrow">
+                    EMERGENCY RESPONSE INFORMATION
+                </span>
+
+                <h1>
+                    Understanding Emergency
+                    Ambulance Services
+                </h1>
+
+                <p>
+                    Explore how ambulance services operate,
+                    how emergency requests are coordinated,
+                    and the importance of timely response.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="dispatch.html" class="btn btn-primary">
+                        Explore the Dispatch Process
+                    </a>
+
+                    <a href="about.html" class="btn btn-outline">
+                        Learn More
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Introduction -->
+        <section class="section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">WHAT WE DO</span>
+
+                    <h2>Making Ambulance Services Easier to Understand</h2>
+
+                    <p>
+                        AmbulanceInfo is an educational platform
+                        designed to improve understanding of
+                        emergency ambulance services and
+                        dispatch coordination.
+                    </p>
+                </div>
+
+                <div class="card-grid">
+
+                    <article class="info-card">
+                        <span class="card-number">01</span>
+                        <h3>Ambulance Services</h3>
+                        <p>
+                            Discover different types of ambulances
+                            and the roles they play in emergency
+                            response and patient transportation.
+                        </p>
+                        <a href="services.html">Explore services &rarr;</a>
+                    </article>
+
+                    <article class="info-card">
+                        <span class="card-number">02</span>
+                        <h3>Dispatch Process</h3>
+                        <p>
+                            Understand how emergency requests
+                            are received, assessed and assigned
+                            to available response resources.
+                        </p>
+                        <a href="dispatch.html">How it works &rarr;</a>
+                    </article>
+
+                    <article class="info-card">
+                        <span class="card-number">03</span>
+                        <h3>Public Resources</h3>
+                        <p>
+                            Access educational resources and
+                            information about emergency
+                            ambulance services.
+                        </p>
+                        <a href="resources.html">View resources &rarr;</a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Dispatch overview -->
+        <section class="section section-alt">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">THE PROCESS</span>
+                    <h2>How Ambulance Dispatch Works</h2>
+                    <p>
+                        A simplified overview of a typical
+                        ambulance dispatch workflow.
+                    </p>
+                </div>
+
+                <div class="process-grid">
+
+                    <article class="process-step">
+                        <span class="step-number">1</span>
+                        <h3>Request</h3>
+                        <p>Emergency assistance is requested.</p>
+                    </article>
+
+                    <article class="process-step">
+                        <span class="step-number">2</span>
+                        <h3>Assessment</h3>
+                        <p>The request and urgency are assessed.</p>
+                    </article>
+
+                    <article class="process-step">
+                        <span class="step-number">3</span>
+                        <h3>Allocation</h3>
+                        <p>An appropriate available ambulance is assigned.</p>
+                    </article>
+
+                    <article class="process-step">
+                        <span class="step-number">4</span>
+                        <h3>Response</h3>
+                        <p>The assigned response team attends to the request.</p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Disclaimer -->
+        <section class="section">
+            <div class="container">
+                <div class="notice">
+                    <h3>Important Notice</h3>
+                    <p>
+                        Dispatcher is an academic informational
+                        website. It does not accept emergency
+                        requests, dispatch ambulances or provide
+                        medical advice.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <div>
+                <h3>Dispatcher</h3>
+                <p>Emergency response education and information.</p>
+            </div>
+
+            <div>
+                <p>Software Project Management</p>
+                <p>Uganda Christian University</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            &copy; 2026 Dispatcher. Academic Project.
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
 
 </body>
 </html>

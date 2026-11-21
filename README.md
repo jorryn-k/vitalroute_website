@@ -1,4 +1,4 @@
-# AmbulanceInfo
+# Dispatcher
 
 An informational website explaining emergency ambulance
 services and the ambulance dispatch process.
