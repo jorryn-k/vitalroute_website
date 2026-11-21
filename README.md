@@ -1,7 +1,12 @@
-# Dispatcher
+# VitalRoute
 
-An informational website explaining emergency ambulance
-services and the ambulance dispatch process.
+Connecting Critical Resources.
+
+## Overview
+
+VitalRoute is an informational website focusing on
+ambulance services, blood supply coordination and
+emergency healthcare resource management.
 
 ## Project Purpose
 
@@ -13,9 +18,11 @@ practical examination at Uganda Christian University.
 - HTML5
 - CSS3
 - JavaScript
+- Git
+- GitHub
 
 ## Scope
 
-The website provides educational information only.
-It does not process patient records, accept live
-emergency requests or dispatch ambulances.
+The website provides informational content only.
+It does not accept emergency requests, dispatch
+ambulances, manage patient records or supply blood.
