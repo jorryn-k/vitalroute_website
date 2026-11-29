@@ -6,6 +6,7 @@
     <meta name="description" content="Learn about emergency ambulance services and the ambulance dispatch process.">
     <title>VitalRoute | Home</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="images/logo.png">
 </head>
 <body>
 
@@ -13,7 +14,7 @@
         <div class="container navbar">
 
             <a href="index.html" class="logo">
-                <img src="images/logo.jpeg" alt="" class="logo-icon">
+                <img src="images/logo.png" alt="" class="logo-icon">
                 <span class="brand-name">Vital<span>Route</span></span>
             </a>
 
@@ -31,6 +32,12 @@
                 <a href="dispatch.html">How It Works</a>
                 <a href="faq.html">FAQs</a>
                 <a href="resources.html">Resources</a>
+
+                <a href="http://localhost:8501"
+                    class="simulator-btn">
+                    Launch Simulator
+                </a>
+
             </nav>
 
         </div>
@@ -76,7 +83,7 @@
                 </div>
 
                 <div class="hero-image">
-                    <img src="images/ambulance.jpg"
+                    <img src="images/emergecy.jpg"
                         alt="Emergency medical ambulance">
                 </div>
 
@@ -188,14 +195,60 @@
                 <div class="notice">
                     <h3>Important Notice</h3>
                     <p>
-                        VitalRoute is an academic informational
-                        website. It does not accept emergency
-                        requests, dispatch ambulances or provide
-                        medical advice.
+                        VitalRoute is an academic informational website
+                        and operations simulation system. All simulated
+                        requests, ambulance allocations and blood inventory
+                        records use fictional data. The system does not
+                        provide real emergency services or medical advice.
                     </p>
                 </div>
             </div>
         </section>
+
+        <section class="simulation-section">
+
+            <h2>VitalRoute Operations Simulator</h2>
+
+            <p>
+                Explore how emergency ambulances and blood
+                resources can be allocated through a centralised
+                resource management system.
+            </p>
+
+            <div class="simulation-grid">
+
+                <div class="simulation-card">
+                    <h3>Ambulance Dispatch</h3>
+                    <p>
+                        Submit simulated emergency requests,
+                        allocate available ambulances and
+                        monitor dispatch progress.
+                    </p>
+                </div>
+
+                <div class="simulation-card">
+                    <h3>Blood Allocation</h3>
+                    <p>
+                        Manage blood inventory, submit hospital
+                        requests and allocate available blood
+                        resources.
+                    </p>
+                </div>
+
+            </div>
+
+            <a href="http://localhost:8501"
+            class="simulator-btn">
+                Launch Operations Simulator
+            </a>
+
+            <p class="simulation-note">
+                Academic demonstration using fictional data.
+                Not intended for real emergency operations.
+            </p>
+
+        </section>
+
 
     </main>
 
